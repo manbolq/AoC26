@@ -1,0 +1,1 @@
+if (input:=list(map(str.strip, open("input","r").readlines()))): sum([sum(list(map(int, [k+c+r < len(input) and 0<=i-r<len(input[0]) and input[k+r][i+c]==input[k+c][i-r]==input[k+c+r][i+c-r]=="#" for c in range(1, len(input[0])-i) for r in range(len(input) - k) ]))) if input[k][i]=="#" else 0 for k in range(len(input)) for i in range(len(input[0]))])

@@ -1,0 +1,1 @@
+if (input:="r"+open("input","r").read()) and (w:=["r","o","y","g","b","v"]) and(ow:=[o[0] for o in sorted([(i, ([w[0]] + w[1:][::-1]).index(i)) for i in input], key=lambda x:x[1])]):print(sum([(w.index(ow[i])-w.index(ow[i-1])-1)%6+1 for i in range(1, len(input))]))

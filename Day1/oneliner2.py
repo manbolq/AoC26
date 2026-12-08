@@ -1,0 +1,1 @@
+if (input:=list(map(int,open("input","r").readlines()))) and (maxs:=sorted(list([input.count(i) for i in set(input)]))[:3]): print(__import__("math").prod(set([i if input.count(i) in maxs else 1 for i in input])))

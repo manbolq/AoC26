@@ -1,0 +1,1 @@
+if (input:="r"+open("input","r").read()) and (w:=["r","o","y","g","b","v"]):print(sum([(w.index(input[i])-w.index(input[i-1])-1)%6+1 for i in range(1, len(input))]))

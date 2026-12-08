@@ -1,0 +1,1 @@
+if (buttons:=[lambda n: 10*n+9, lambda n: 10*n+3, lambda n: int(str(n).replace("0","4")), lambda n: n//3, lambda n: n*6, lambda n: n//10, lambda n: n*9, lambda n: int(oct(n)[2:]), lambda n: int(str(n).replace("1","9")), lambda n: n]): print(sum({f(g(h(0))) for f in buttons for g in buttons for h in buttons}))

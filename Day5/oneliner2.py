@@ -1,0 +1,1 @@
+if (buttons:=[lambda n: 10*n+9, lambda n: 10*n+3, lambda n: int(str(n).replace("0","4")), lambda n: n//3, lambda n: n*6, lambda n: n//10, lambda n: n*9, lambda n: int(oct(n)[2:]), lambda n: int(str(n).replace("1","9"))]) and (s:={0}): print([sum(s:=s.union({f(n) if f(n)<=9999 and f(n) not in s else 0 for f in buttons for n in s})) for _ in range(200)][-1])

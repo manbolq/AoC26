@@ -1,0 +1,1 @@
+if (input:=["".join(list(map(str.strip, open("input","r").readlines())))]): print([ [all([len({b[i] for i in range(j, len(b), n)}.difference({"?"}))<=1 for j in range(n)]) for n in range(1,len(b)+1)].index(True)+1 for b in input][0])
